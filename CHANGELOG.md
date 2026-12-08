@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.0.1
+
+**Fixes**
+- The game no longer quits to the HOME Menu after a long session when it loads a large model
+  (for example walking into a business). When the main memory is too fragmented for a big
+  block, the block now comes from spare graphics memory.
+- Removed the dance party, which froze the game while its animations loaded.
+
+**New**
+- Smoking: a **Smoke** row on the home menu, and a smoking lounge in place of the dance spot.
+  Other players in the room see you smoke.
+- Online chat is typed on a keyboard on the lower screen, so the game keeps running while you
+  type.
+
+1.0 and 1.0.1 players can't join each other's rooms; update to play together.
+
 ## 1.0
 
 The first public release.

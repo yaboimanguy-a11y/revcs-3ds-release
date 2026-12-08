@@ -48,12 +48,12 @@ Games or Take-Two Interactive.
     engine files;
   - a Mac or a Linux PC (Windows through WSL).
 
-The converter's own README (inside `revcs-1.0-converter.zip`) has the full list of tools and
+The converter's own README (inside `revcs-1.0.1-converter.zip`) has the full list of tools and
 steps.
 
 ## Installing
 
-1. **Make the data.** Unzip `revcs-1.0-converter.zip` and run:
+1. **Make the data.** Unzip `revcs-1.0.1-converter.zip` and run:
    ```sh
    scripts/setup-vcs.sh VCS.iso path/to/relcs path/to/out/revcs
    ```
@@ -64,7 +64,7 @@ steps.
    - **Homebrew Launcher:** copy `revcs.3dsx` to `sdmc:/3ds/`.
 
 <p align="center"><img src="images/revcs-cia-qr.png" width="220" alt="QR code for revcs.cia"><br>
-<sub>revcs.cia (v1.0) for FBI's Remote Install</sub></p>
+<sub>revcs.cia (v1.0.1) for FBI's Remote Install</sub></p>
 
 ## Online
 
@@ -190,7 +190,7 @@ Open an issue with:
 
 - what you were doing;
 - your console model;
-- the version shown on the online page (for example `1.0 7686a03`);
+- the version shown on the online page (for example `1.0.1 868e821`);
 - `sdmc:/3ds/revcs/boot.log` from right after the problem.
 
 For crashes, a photo of the crash screen helps.
@@ -214,7 +214,7 @@ Third-party code inside the release files, with each licence in [`licenses/`](li
 | mpg123 (3DS port) | GNU LGPL 2.1 |
 | rg_etc1 (in the converter) | zlib |
 
-OpenAL Soft and mpg123 are linked statically. As the LGPL requires, `revcs-1.0-relink.zip`
+OpenAL Soft and mpg123 are linked statically. As the LGPL requires, `revcs-1.0.1-relink.zip`
 holds the game's object files and a link script. With them you can relink reVCS against your
 own modified build of either library; see `RELINK.md` inside it.
 

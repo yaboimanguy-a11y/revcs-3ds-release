@@ -1,5 +1,19 @@
 <p align="center"><img src="images/banner.png" width="512" alt="reVCS"></p>
 
+
+---
+
+### ☕ Support My Work
+
+If you enjoy my projects, find them useful, or simply want to support what I do, consider buying me a coffee!
+
+Every little bit helps me continue developing, improving, and sharing more projects with the community. It's greatly appreciated!
+
+<a href="https://ko-fi.com/braden3ds" target="_blank">
+  <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Buy Me a Coffee at Ko-fi" />
+</a>
+
+
 # reVCS for Nintendo 3DS
 
 **Grand Theft Auto: Vice City Stories** running natively on the New Nintendo 3DS, with an

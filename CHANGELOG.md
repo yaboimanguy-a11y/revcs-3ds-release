@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.1
+
+- Fixed being unable to drive Marty's truck after the store scene in the first mission with
+  Marty (getting out and back in worked around it). The same could happen wherever a mission
+  seats you in a car.
+
+1.1 and 1.1.1 players can't join each other's rooms; update to play together.
+
 ## 1.1
 
 **Fighting**

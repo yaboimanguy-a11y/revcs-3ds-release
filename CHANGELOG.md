@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.0.2
+
+**Easier to install**
+- The **REGTA Installer** now makes the reVCS data too: pick your VCS disc image and reLCS
+  folder, pick the SD card, and it does the rest. For Windows, macOS and Linux.
+- The command-line converter is now one program for Windows, macOS and Linux, with nothing
+  else to install (no WSL, Node.js, Python or Homebrew packages).
+
+**Fixes**
+- Fixed a crash when a mission character's partner was pulled into the seat another mission
+  character was in (seen in Phil's missions).
+- Mission cars in chases follow the roads again instead of driving into the same wall over
+  and over: some stretches of road weren't joined to the rest, so no route reached them.
+  (Needs the data made again with the 1.0.2 converter.)
+- Vic shows up in cutscenes in every outfit (he was invisible in Marty's first mission).
+  (Needs the data made again.)
+- Removed **Save Game** from the lower screen's menu, which could break the game. Save at a
+  safehouse as usual.
+
+**New**
+- **Actions** on the lower screen's menu, in place of Smoke: smoke, phone call, hands up,
+  crouch, cower, catch your breath, chat, look around, scratch your head, flip off. Move or
+  press a button to stop. Other players in an online room see them.
+- **L3 and R3** buttons on the lower screen's home menu, for the controls that need them.
+- Gang members and mission characters lean out of the window when they shoot from a car.
+
+1.0.1 and 1.0.2 players can't join each other's rooms; update to play together.
+
 ## 1.0.1
 
 **Fixes**

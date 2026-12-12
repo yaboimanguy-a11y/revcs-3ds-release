@@ -46,25 +46,31 @@ Games or Take-Two Interactive.
   - your own **Vice City Stories PS2 disc, US release (SLUS-21590)**, as an `.iso`;
   - a converted **reLCS** folder (Liberty City Stories for 3DS); reVCS borrows a few of LCS's
     engine files;
-  - a Mac or a Linux PC (Windows through WSL).
-
-The converter's own README (inside `revcs-1.0.1-converter.zip`) has the full list of tools and
-steps.
+  - a Windows, macOS or Linux computer with about 10 GB free while it works, and an internet
+    connection the first time.
 
 ## Installing
 
-1. **Make the data.** Unzip `revcs-1.0.1-converter.zip` and run:
-   ```sh
-   scripts/setup-vcs.sh VCS.iso path/to/relcs path/to/out/revcs
-   ```
-2. **Copy the folder** it writes to the SD card as `sdmc:/3ds/revcs/`.
+1. **Make the data.** Either way:
+   - **REGTA Installer** (easiest): download `REGTA-Installer-reVCS-<your system>.zip`, open
+     it, choose *Vice City Stories (reVCS)*, then your disc image, your reLCS folder and the
+     SD card's `3ds` folder.
+   - **Command line:** unzip `revcs-converter-<your system>.zip` and run, in that folder,
+     ```sh
+     revcs-converter VCS.iso path/to/relcs path/to/out/revcs
+     ```
+     (`./revcs-converter` on macOS and Linux). Its README has the details.
+
+   The conversion takes an hour or more. If it's stopped, run it again: finished steps are
+   skipped.
+2. **Copy the folder** it writes (the installer does this for you) to the SD card as `sdmc:/3ds/revcs/`.
 3. **Install the game**, either way:
    - **HOME Menu (CIA):** in FBI, choose *Remote Install → Scan QR Code* and scan the code
      below, or copy `revcs.cia` to the SD card and install it from FBI's file browser.
    - **Homebrew Launcher:** copy `revcs.3dsx` to `sdmc:/3ds/`.
 
 <p align="center"><img src="images/revcs-cia-qr.png" width="220" alt="QR code for revcs.cia"><br>
-<sub>revcs.cia (v1.0.1) for FBI's Remote Install</sub></p>
+<sub>revcs.cia (v1.0.2) for FBI's Remote Install</sub></p>
 
 ## Online
 
@@ -190,7 +196,7 @@ Open an issue with:
 
 - what you were doing;
 - your console model;
-- the version shown on the online page (for example `1.0.1 868e821`);
+- the version shown on the online page (for example `1.0.2 381d5da`);
 - `sdmc:/3ds/revcs/boot.log` from right after the problem.
 
 For crashes, a photo of the crash screen helps.
@@ -213,8 +219,13 @@ Third-party code inside the release files, with each licence in [`licenses/`](li
 | OpenAL Soft (3DS port) | GNU LGPL 2 |
 | mpg123 (3DS port) | GNU LGPL 2.1 |
 | rg_etc1 (in the converter) | zlib |
+| Python, PyInstaller (converter, installer) | PSF; GPL 2 with bootloader exception |
+| wasmtime (converter) | Apache 2.0 |
+| certifi (converter) | MPL 2.0 |
+| FFmpeg (converter, installer) | GNU GPL 2 or later |
+| BusyBox (Windows converter) | GNU GPL 2 |
 
-OpenAL Soft and mpg123 are linked statically. As the LGPL requires, `revcs-1.0.1-relink.zip`
+OpenAL Soft and mpg123 are linked statically. As the LGPL requires, `revcs-1.0.2-relink.zip`
 holds the game's object files and a link script. With them you can relink reVCS against your
 own modified build of either library; see `RELINK.md` inside it.
 

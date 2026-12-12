@@ -10,8 +10,21 @@ under their licences (full texts in `licenses/`):
 - **OpenAL Soft** (3DS port): GNU Library General Public License 2 (or later).
 - **mpg123** (3DS port): Copyright (c) 1995-2020 by Michael Hipp and others. GNU Lesser
   General Public License 2.1.
-- **rg_etc1** (converter only): Rich Geldreich. zlib licence; the notice is
-  in its source files.
+
+The data converter (`revcs-converter-*.zip`) and the REGTA Installer also include:
+
+- **rg_etc1**: Rich Geldreich. zlib licence; the notice is in its source files.
+- **Python**: Copyright (c) 2001 Python Software Foundation. PSF licence.
+- **PyInstaller** bootloader: GNU GPL 2 with the bootloader exception.
+- **wasmtime** (and its Python bindings): the Bytecode Alliance. Apache licence 2.0.
+- **certifi**: Kenneth Reitz. Mozilla Public License 2.0. Source:
+  https://github.com/certifi/python-certifi
+- **FFmpeg**: the FFmpeg developers. Unmodified static GPL builds (GNU GPL 2 or later) from
+  https://evermeet.cx/ffmpeg/ (macOS) and https://github.com/BtbN/FFmpeg-Builds (Windows,
+  Linux). Source: https://ffmpeg.org/download.html, and the build scripts at those pages.
+- **BusyBox** (Windows only): busybox-w32 by Ron Yorston, release FRP-6354-g5f09fb446,
+  unmodified. GNU GPL 2. Source: https://github.com/rmyorston/busybox-w32 (tag
+  `FRP-6354-g5f09fb446`) and https://frippery.org/busybox/.
 
 ## LGPL relinking
 

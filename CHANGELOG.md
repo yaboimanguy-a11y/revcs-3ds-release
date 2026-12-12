@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.1
+
+**Fighting**
+- Fist fights and melee work much more like the original: punch combos, chained swings with
+  bats and similar weapons, a shove with long guns, and handguns that simply fire up close.
+- Pedestrians pick far fewer fights. Most run; bumping into someone only sets off a hothead.
+- Lock-on prefers whoever is attacking you.
+
+**Fixes**
+- Less delay before the detailed world replaces the far models when you drive fast.
+- Far models no longer show over Phil's building.
+- Cutscene speech no longer stutters and falls behind the picture.
+- Mission cars keep their route when a mission repeats the same order, and rejoin the road
+  when their order changes.
+- Many more mission script commands behave as in the original.
+- Interiors keep their surroundings loaded. (Needs the data made again with the 1.1
+  converter or installer.)
+
+1.0.2 and 1.1 players can't join each other's rooms; update to play together.
+
 ## 1.0.2
 
 **Easier to install**

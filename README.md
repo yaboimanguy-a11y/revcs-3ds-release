@@ -70,7 +70,7 @@ Games or Take-Two Interactive.
    - **Homebrew Launcher:** copy `revcs.3dsx` to `sdmc:/3ds/`.
 
 <p align="center"><img src="images/revcs-cia-qr.png" width="220" alt="QR code for revcs.cia"><br>
-<sub>revcs.cia (v1.0.2) for FBI's Remote Install</sub></p>
+<sub>revcs.cia (v1.1) for FBI's Remote Install</sub></p>
 
 ## Online
 
@@ -196,7 +196,7 @@ Open an issue with:
 
 - what you were doing;
 - your console model;
-- the version shown on the online page (for example `1.0.2 381d5da`);
+- the version shown on the online page (for example `1.1 <commit>`);
 - `sdmc:/3ds/revcs/boot.log` from right after the problem.
 
 For crashes, a photo of the crash screen helps.
@@ -225,7 +225,7 @@ Third-party code inside the release files, with each licence in [`licenses/`](li
 | FFmpeg (converter, installer) | GNU GPL 2 or later |
 | BusyBox (Windows converter) | GNU GPL 2 |
 
-OpenAL Soft and mpg123 are linked statically. As the LGPL requires, `revcs-1.0.2-relink.zip`
+OpenAL Soft and mpg123 are linked statically. As the LGPL requires, `revcs-1.1-relink.zip`
 holds the game's object files and a link script. With them you can relink reVCS against your
 own modified build of either library; see `RELINK.md` inside it.
 

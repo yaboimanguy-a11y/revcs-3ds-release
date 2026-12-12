@@ -64,13 +64,14 @@ Games or Take-Two Interactive.
    The conversion takes an hour or more. If it's stopped, run it again: finished steps are
    skipped.
 2. **Copy the folder** it writes (the installer does this for you) to the SD card as `sdmc:/3ds/revcs/`.
+   `DATA`, `models` and the other folders go directly in it, not in a second `revcs` folder.
 3. **Install the game**, either way:
    - **HOME Menu (CIA):** in FBI, choose *Remote Install → Scan QR Code* and scan the code
      below, or copy `revcs.cia` to the SD card and install it from FBI's file browser.
    - **Homebrew Launcher:** copy `revcs.3dsx` to `sdmc:/3ds/`.
 
 <p align="center"><img src="images/revcs-cia-qr.png" width="220" alt="QR code for revcs.cia"><br>
-<sub>revcs.cia (v1.1.1) for FBI's Remote Install</sub></p>
+<sub>revcs.cia (v1.1.2) for FBI's Remote Install</sub></p>
 
 ## Online
 
@@ -196,7 +197,7 @@ Open an issue with:
 
 - what you were doing;
 - your console model;
-- the version shown on the online page (for example `1.1.1 <commit>`);
+- the version shown on the online page (for example `1.1.2 <commit>`);
 - `sdmc:/3ds/revcs/boot.log` from right after the problem.
 
 For crashes, a photo of the crash screen helps.
@@ -225,7 +226,7 @@ Third-party code inside the release files, with each licence in [`licenses/`](li
 | FFmpeg (converter, installer) | GNU GPL 2 or later |
 | BusyBox (Windows converter) | GNU GPL 2 |
 
-OpenAL Soft and mpg123 are linked statically. As the LGPL requires, `revcs-1.1.1-relink.zip`
+OpenAL Soft and mpg123 are linked statically. As the LGPL requires, `revcs-1.1.2-relink.zip`
 holds the game's object files and a link script. With them you can relink reVCS against your
 own modified build of either library; see `RELINK.md` inside it.
 

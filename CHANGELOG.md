@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.1.2
+
+**Black screens**
+- The game now says what is wrong when its data is missing, incomplete or in the wrong folder.
+  Before, most of these were a black screen or a silent return to the HOME Menu.
+- The installer puts the data in the right place whichever folder you pick: the SD card, its
+  `3ds` folder (also when it shows as `3DS`), or `3ds/revcs` itself.
+
+**Making the data**
+- The Linux converter and installer work. A library was missing from every earlier Linux zip.
+- The converter checks its own files and tools, the disc image and the reLCS folder before it
+  starts, and names any file that is missing or damaged.
+- Half-finished work from an older converter is no longer reused. If you still hear static
+  after updating from data made by hand with 1.0 or 1.0.1, make the data again.
+- A step that fails stops the conversion instead of carrying on with files missing.
+
+If your game runs, you don't need to make the data again: data from 1.1 and 1.1.1 is fine.
+
+1.1.1 and 1.1.2 players can't join each other's rooms; update to play together.
+
 ## 1.1.1
 
 - Fixed being unable to drive Marty's truck after the store scene in the first mission with

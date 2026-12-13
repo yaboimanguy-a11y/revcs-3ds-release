@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.3
+
+- Fixed New Game staying on a black screen for good after loading. Every version from 1.0.2
+  to 1.1.2 had this, whatever data you used; loading a save was fine. A later story mission
+  could have stopped the same way.
+
+Only the game changed: update `revcs.3dsx` or `revcs.cia`. If you made your data with 1.1 or
+later, you don't need to make it again.
+
+1.1.2 and 1.1.3 players can't join each other's rooms; update to play together.
+
 ## 1.1.2
 
 **Black screens**
